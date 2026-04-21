@@ -2,3 +2,4 @@ node_modules
 myApp/node_modules 
 dist 
 build 
+lab3/myApp/node_modules 
