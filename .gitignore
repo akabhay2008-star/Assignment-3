@@ -1,0 +1,4 @@
+node_modules 
+myApp/node_modules 
+dist 
+build 
